@@ -1,0 +1,19 @@
+.app-switcher {
+  display: flex;
+  gap: var(--space-8);
+  padding: var(--space-12) var(--space-24);
+  border-bottom: var(--border-size-default) solid var(--border-base-default);
+  background: var(--background-surface-default);
+}
+.app-switcher button {
+  border: none;
+  background: transparent;
+  padding: var(--space-8) var(--space-16);
+  border-radius: var(--radius4);
+  font-family: var(--font-family-body);
+  font-weight: var(--font-weight-semiBold);
+  font-size: 14px;
+  color: var(--text-body-subtle);
+  cursor: pointer;
+}
+.app-switcher button.active { background: var(--background-action-inverse-default); color: var(--text-action-default); }

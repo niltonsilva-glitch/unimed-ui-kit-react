@@ -1,0 +1,30 @@
+.ch-featured { padding: var(--space-24) var(--space-120); display: flex; gap: var(--space-16); flex-wrap: wrap; }
+.ch-fcard {
+  flex: 1 0 0;
+  min-width: 260px;
+  background: var(--background-surface-default);
+  border: var(--border-size-default) solid var(--green-dark-700);
+  border-radius: var(--radius16);
+  padding: var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+.ch-fcard__title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-8); }
+.ch-fcard__title { font-family: var(--font-family-display); font-size: 16px; line-height: 24px; color: var(--text-body-default); margin: 0; }
+.ch-fcard__icon { font-size: 32px; flex: none; }
+.ch-fcard__value-row { display: flex; align-items: center; gap: var(--space-8); }
+.ch-fcard__value { font-family: var(--font-family-display); font-size: 22px; line-height: 32px; color: var(--text-body-default); }
+.ch-fcard__period { font-size: 12px; color: var(--text-body-subtle); }
+.ch-fcard__btn {
+  margin-top: auto;
+  border: var(--border-size-default) solid var(--green-dark-700);
+  border-radius: var(--radius4);
+  padding: var(--space-8) var(--space-16);
+  background: transparent;
+  color: var(--green-dark-700);
+  font-family: var(--font-family-body);
+  font-weight: var(--font-weight-semiBold);
+  font-size: 12px;
+  cursor: pointer;
+}

@@ -1,0 +1,16 @@
+.u-pagination { display: flex; align-items: center; justify-content: space-between; font-family: var(--font-family-body); width: 100%; }
+.u-pagination__summary { color: var(--text-body-subtle); font-size: 14px; }
+.u-pagination__pages { display: flex; align-items: center; gap: var(--space-8); }
+.u-pagination__item {
+  display: flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px;
+  border-radius: var(--radius4);
+  border: var(--border-size-default) solid var(--border-base-default);
+  background: var(--background-surface-default);
+  color: var(--text-body-subtle);
+  font-size: 14px;
+  cursor: pointer;
+}
+.u-pagination__item--active { border-width: var(--border-size-selected); border-color: var(--border-brand-default); color: var(--text-action-default); cursor: default; }
+.u-pagination__item--disabled { background: var(--background-disabled); border-color: var(--neutral-300); color: var(--text-disabled); cursor: not-allowed; }
+.u-pagination__ellipsis { color: var(--text-body-subtle); font-size: 14px; padding: 0 var(--space-4); }
