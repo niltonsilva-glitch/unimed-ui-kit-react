@@ -1,0 +1,33 @@
+/* Utilitários — subconjunto usado pelos componentes deste kit */
+.background-action-default { background-color: var(--background-action-default); }
+.background-action-hover:hover { background-color: var(--background-action-hover); }
+.background-action-inverse-default { background-color: var(--background-action-inverse-default); }
+.background-danger-inverse-default { background-color: var(--background-danger-inverse-default); }
+.background-success-inverse-default { background-color: var(--background-success-inverse-default); }
+.background-warning-inverse-default { background-color: var(--background-warning-inverse-default); }
+.background-info-inverse-default { background-color: var(--background-info-inverse-default); }
+.background-surface-default { background-color: var(--background-surface-default); }
+.background-disabled { background-color: var(--background-disabled); }
+
+.text-body-default { color: var(--text-body-default); }
+.text-body-subtle { color: var(--text-body-subtle); }
+.text-inverse { color: var(--text-inverse); }
+.text-danger-default { color: var(--text-danger-default); }
+.text-success-default { color: var(--text-success-default); }
+.text-warning-default { color: var(--text-warning-default); }
+.text-info-default { color: var(--text-info-default); }
+.text-disabled { color: var(--text-disabled); }
+
+.border-base-default { border-color: var(--border-base-default); }
+.border-action-default { border-color: var(--border-action-default); }
+.border-danger-default { border-color: var(--border-danger-default); }
+.border-success-default { border-color: var(--border-success-default); }
+.border-warning-default { border-color: var(--border-warning-default); }
+.border-info-default { border-color: var(--border-info-default); }
+
+.radius4 { border-radius: var(--radius4); }
+.radius8 { border-radius: var(--radius8); }
+.radius16 { border-radius: var(--radius16); }
+.radiusFull { border-radius: var(--radiusFull); }
+
+.opacityDisabled { opacity: var(--opacityDisabled); }

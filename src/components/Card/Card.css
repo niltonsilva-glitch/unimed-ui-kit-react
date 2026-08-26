@@ -1,0 +1,9 @@
+.u-card {
+  background: var(--background-surface-default);
+  border: var(--border-size-default) solid var(--border-base-default);
+  border-radius: var(--radius8);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-24);
+}
+.u-card__title { font-family: var(--font-family-display); font-weight: var(--font-weight-semiBold); font-size: 20px; line-height: 30px; margin-bottom: var(--space-8); }
+.u-card__body { font-family: var(--font-family-body); font-size: 14px; line-height: 20px; color: var(--text-body-subtle); }

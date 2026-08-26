@@ -1,0 +1,40 @@
+/* Escala tipográfica — Unimed Design System (Desktop) */
+@font-face {
+  font-family: 'Unimed Sans 2020';
+  src: local('Unimed Sans 2020');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Unimed Slab 2020';
+  src: local('Unimed Slab 2020');
+  font-display: swap;
+}
+
+.display-lg-bold { font-family: var(--font-family-display); font-weight: var(--font-weight-bold); font-size: 40px; line-height: 48px; }
+.display-md-bold { font-family: var(--font-family-display); font-weight: var(--font-weight-bold); font-size: 36px; line-height: 44px; }
+.display-sm-bold { font-family: var(--font-family-display); font-weight: var(--font-weight-bold); font-size: 32px; line-height: 40px; }
+
+.heading-xl-bold { font-family: var(--font-family-display); font-weight: var(--font-weight-bold); font-size: 28px; line-height: 36px; }
+.heading-lg-semiBold { font-family: var(--font-family-display); font-weight: var(--font-weight-semiBold); font-size: 24px; line-height: 36px; }
+.heading-md-semiBold { font-family: var(--font-family-display); font-weight: var(--font-weight-semiBold); font-size: 22px; line-height: 32px; }
+.heading-sm-semiBold { font-family: var(--font-family-display); font-weight: var(--font-weight-semiBold); font-size: 20px; line-height: 30px; }
+.heading-xs-semiBold { font-family: var(--font-family-display); font-weight: var(--font-weight-semiBold); font-size: 18px; line-height: 28px; }
+.heading-2xs-semiBold { font-family: var(--font-family-display); font-weight: var(--font-weight-semiBold); font-size: 16px; line-height: 24px; }
+
+.body-lg-regular { font-family: var(--font-family-body); font-weight: var(--font-weight-regular); font-size: 16px; line-height: 24px; }
+.body-md-regular { font-family: var(--font-family-body); font-weight: var(--font-weight-regular); font-size: 14px; line-height: 20px; }
+.body-sm-regular { font-family: var(--font-family-body); font-weight: var(--font-weight-regular); font-size: 12px; line-height: 18px; }
+
+.action-lg-semiBold { font-family: var(--font-family-body); font-weight: var(--font-weight-semiBold); font-size: 20px; line-height: 30px; }
+.action-md-semiBold { font-family: var(--font-family-body); font-weight: var(--font-weight-semiBold); font-size: 16px; line-height: 24px; }
+.action-sm-semiBold { font-family: var(--font-family-body); font-weight: var(--font-weight-semiBold); font-size: 14px; line-height: 20px; }
+.action-xs-semiBold { font-family: var(--font-family-body); font-weight: var(--font-weight-semiBold); font-size: 12px; line-height: 18px; }
+
+.overline-lg-semiBold { font-family: var(--font-family-body); font-weight: var(--font-weight-semiBold); font-size: 12px; line-height: 18px; text-transform: uppercase; letter-spacing: .04em; }
+.overline-md-semiBold { font-family: var(--font-family-body); font-weight: var(--font-weight-semiBold); font-size: 10px; line-height: 14px; text-transform: uppercase; letter-spacing: .04em; }
+
+@media (max-width: 767px) {
+  .display-lg-bold { font-size: 36px; line-height: 44px; }
+  .display-md-bold { font-size: 32px; line-height: 40px; }
+  .display-sm-bold { font-size: 30px; line-height: 36px; }
+}

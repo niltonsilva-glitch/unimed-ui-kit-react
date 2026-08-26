@@ -1,0 +1,141 @@
+/*
+  Unimed Design System — tokens
+  Fonte: UnimedDesignSystem2026 (Azure DevOps) / boilerplate/DesignSystem/Core
+  Portado 1:1 a partir de _primitive.scss + _tokens.scss (via Core/Base/_root.scss)
+*/
+:root {
+  color-scheme: light;
+
+  /* ---- Primitivas ---- */
+  --white: #fff;
+  --neutral-100: #f7f8fa; --neutral-200: #d3d9de; --neutral-300: #b6bfc8;
+  --neutral-400: #9ca6af; --neutral-500: #788087; --neutral-600: #646b72;
+  --neutral-700: #464d53; --neutral-800: #2e3238; --neutral-900: #171a1c;
+  --black: #000;
+
+  --green-unimed-100: #ccebdf; --green-unimed-200: #99d6be; --green-unimed-300: #6bbf9c;
+  --green-unimed-400: #32ac7c; --green-unimed-500: #00995d; --green-unimed-600: #028b56;
+  --green-unimed-700: #047b4d; --green-unimed-800: #03633e; --green-unimed-900: #024a2e;
+
+  --green-citric-100: #edf5d6; --green-citric-200: #dbebad; --green-citric-300: #cae184;
+  --green-citric-400: #b1d34b; --green-citric-500: #a1c33c; --green-citric-600: #859e38;
+  --green-citric-700: #6f842f; --green-citric-800: #4f5e21; --green-citric-900: #303914;
+
+  --orange-100: #fde4d2; --orange-200: #fbc9a6; --orange-300: #f8af79; --orange-400: #f6944d;
+  --orange-500: #f47920; --orange-600: #cb651a; --orange-700: #9d4e15; --orange-800: #70380f; --orange-900: #442209;
+
+  --green-dark-100: #ccdcdb; --green-dark-200: #b3cbca; --green-dark-300: #99b8b7;
+  --green-dark-400: #78a19f; --green-dark-500: #669594; --green-dark-600: #5d8887;
+  --green-dark-700: #337170; --green-dark-800: #285857; --green-dark-900: #004e4c;
+
+  --yellow-100: #fffaea; --yellow-200: #fff5d5; --yellow-300: #ffefc0; --yellow-400: #ffeaab;
+  --yellow-500: #ffe596; --yellow-600: #ffb934; --yellow-700: #ffa700; --yellow-800: #cc8600; --yellow-900: #996400;
+
+  --pink-100: #fcf5f5; --pink-200: #f9ebeb; --pink-300: #f7e1e1; --pink-400: #f4d7d7;
+  --pink-500: #f1cdcd; --pink-600: #d78585; --pink-700: #ac6a6a; --pink-800: #8a5555; --pink-900: #6e4444;
+
+  --green-lime-100: #f5f9f1; --green-lime-200: #e1eed6; --green-lime-300: #dcebd3;
+  --green-lime-400: #d7e9c9; --green-lime-500: #cde3bb; --green-lime-600: #85b464;
+  --green-lime-700: #6a9050; --green-lime-800: #557340; --green-lime-900: #445c33;
+
+  --blue-100: #edf7f8; --blue-200: #dbeff2; --blue-300: #c8e8eb; --blue-400: #b6e0e5;
+  --blue-500: #a4d8de; --blue-600: #449ba8; --blue-700: #367c86; --blue-800: #2b636b; --blue-900: #224f56;
+
+  --salmon-100: #f6edea; --salmon-200: #eddbd4; --salmon-300: #e4c8bf; --salmon-400: #dbb6a9;
+  --salmon-500: #d2a494; --salmon-600: #ad6956; --salmon-700: #8c5346; --salmon-800: #6b3d36; --salmon-900: #4b2827;
+
+  --beige-100: #fbf9f7; --beige-200: #f7f4f0; --beige-300: #f4eee8; --beige-400: #f0e9e1;
+  --beige-500: #ece3d9; --beige-600: #cab49d; --beige-700: #a7907f; --beige-800: #86695f; --beige-900: #5c413f;
+
+  --red-100: #fde1e1; --red-200: #ffd9d9; --red-300: #fcc1c1; --red-400: #faa1a1;
+  --red-500: #f97d7d; --red-600: #f85151; --red-700: #e42525; --red-800: #bf2222; --red-900: #991b1b;
+
+  /* ---- Tokens semânticos ---- */
+  --background-action-default: var(--green-unimed-500);
+  --background-action-hover: var(--green-unimed-800);
+  --background-action-pressed: var(--green-unimed-900);
+  --background-action-inverse-default: var(--green-unimed-100);
+  --background-action-inverse-hover: var(--green-unimed-200);
+  --background-action-inverse-pressed: var(--green-unimed-300);
+  --background-brand-default: var(--green-unimed-500);
+
+  --background-info-default: var(--blue-700);
+  --background-info-hover: var(--blue-800);
+  --background-info-pressed: var(--blue-900);
+  --background-info-inverse-default: var(--blue-100);
+  --background-info-inverse-hover: var(--blue-200);
+
+  --background-success-default: var(--green-lime-700);
+  --background-success-hover: var(--green-lime-800);
+  --background-success-pressed: var(--green-lime-900);
+  --background-success-inverse-default: var(--green-lime-100);
+  --background-success-inverse-hover: var(--green-lime-200);
+
+  --background-warning-default: var(--yellow-700);
+  --background-warning-hover: var(--yellow-800);
+  --background-warning-pressed: var(--yellow-900);
+  --background-warning-inverse-default: var(--yellow-100);
+  --background-warning-inverse-hover: var(--yellow-200);
+
+  --background-danger-default: var(--red-700);
+  --background-danger-hover: var(--red-800);
+  --background-danger-pressed: var(--red-900);
+  --background-danger-inverse-default: var(--red-100);
+  --background-danger-inverse-hover: var(--red-200);
+
+  --background-disabled: var(--neutral-200);
+  --background-surface-default: var(--white);
+  --background-base-default: var(--neutral-100);
+  --background-dark-default: var(--neutral-800);
+
+  --text-body-default: var(--neutral-900);
+  --text-body-subtle: var(--neutral-600);
+  --text-action-default: var(--green-unimed-700);
+  --text-disabled: var(--neutral-400);
+  --text-inverse: var(--white);
+  --text-danger-default: var(--red-700);
+  --text-success-default: var(--green-lime-700);
+  --text-warning-default: var(--yellow-800);
+  --text-info-default: var(--blue-700);
+  --text-link-default: var(--green-unimed-700);
+  --text-link-hover: var(--green-unimed-800);
+  --text-link-pressed: var(--green-unimed-900);
+
+  --border-base-default: var(--neutral-200);
+  --border-base-subtle: var(--neutral-400);
+  --border-action-default: var(--green-unimed-500);
+  --border-brand-default: var(--green-unimed-500);
+  --border-danger-default: var(--red-700);
+  --border-success-default: var(--green-lime-700);
+  --border-warning-default: var(--yellow-700);
+  --border-info-default: var(--blue-700);
+  --border-focused: var(--green-unimed-500);
+
+  --color-primary: var(--green-unimed-500);
+  --color-secondary: var(--orange-500);
+  --color-primary-hover: var(--background-action-hover);
+  --color-primary-selected: var(--background-action-pressed);
+
+  /* ---- Radius / Border ---- */
+  --radiusNone: 0px; --radius4: 4px; --radius8: 8px; --radius16: 16px; --radiusFull: 999px;
+  --border-size-default: 1px; --border-size-selected: 2px; --border-size-focused: 2px; --border-size-strong: 4px;
+
+  /* ---- Espaçamento ---- */
+  --space-none: 0px; --space-2: 2px; --space-4: 4px; --space-8: 8px; --space-12: 12px;
+  --space-16: 16px; --space-24: 24px; --space-32: 32px; --space-40: 40px; --space-48: 48px;
+  --space-56: 56px; --space-64: 64px; --space-72: 72px; --space-80: 80px; --space-120: 120px;
+
+  /* ---- Opacidade ---- */
+  --opacityDisabled: 0.4; --opacityOverlay: 0.6;
+
+  /* ---- Sombras ---- */
+  --shadow-sm: 0px 2px 4px 0px rgba(0,0,0,.10);
+  --shadow-md: 0px 4px 6px 0px rgba(0,0,0,.10);
+  --shadow-lg: 0px 6px 8px 0px rgba(0,0,0,.10);
+  --shadow-xl: 0px 8px 10px 0px rgba(0,0,0,.10);
+
+  /* ---- Tipografia ---- */
+  --font-family-display: 'Unimed Slab 2020', Georgia, 'Times New Roman', serif;
+  --font-family-body: 'Unimed Sans 2020', -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-weight-light: 300; --font-weight-regular: 400; --font-weight-semiBold: 600; --font-weight-bold: 700;
+}

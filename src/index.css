@@ -1,0 +1,20 @@
+@import './tokens/tokens.css';
+@import './tokens/typography.css';
+@import './tokens/utilities.css';
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--background-base-default);
+  color: var(--text-body-default);
+  font-family: var(--font-family-body);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 { font-family: var(--font-family-display); font-weight: var(--font-weight-bold); margin: 0; }
+p { margin: 0; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: var(--border-size-focused) solid var(--border-focused);
+  outline-offset: 2px;
+}
