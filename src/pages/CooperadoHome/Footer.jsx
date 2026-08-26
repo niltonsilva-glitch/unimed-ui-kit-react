@@ -6,6 +6,7 @@ const columns = [
     groups: [
       {
         heading: 'Financeiro',
+        openByDefault: true,
         links: [
           'Extrato Médico Unificado', 'Simulador de valores honorários', 'Calendário de Entrega de Faturas',
           'Demonstrativo Imposto de Renda', 'Declaração INSS', 'Extrato do INSS', 'Revisão de pagamento',
@@ -51,33 +52,68 @@ const columns = [
   },
 ]
 
+const socials = [
+  { label: 'Facebook', icon: 'f' },
+  { label: 'Twitter/X', icon: '𝕏' },
+  { label: 'LinkedIn', icon: 'in' },
+  { label: 'YouTube', icon: '▶' },
+  { label: 'Instagram', icon: '📷' },
+]
+
+function FooterColumn({ col, colIndex }) {
+  // Desktop: plain title + always-visible groups.
+  // Mobile: whole column is a <details> accordion; first column opens by default.
+  return (
+    <details className="ch-footer__col" open={colIndex === 0}>
+      <summary className="ch-footer__col-title">{col.title}</summary>
+      <div className="ch-footer__col-body">
+        {col.groups.map((g) => (
+          g.links.length ? (
+            <details key={g.heading} className="ch-footer__group" open={g.openByDefault}>
+              <summary className="ch-footer__group-heading">{g.heading}</summary>
+              <ul className="ch-footer__list">
+                {g.links.map((l) => (
+                  <li key={l}><a href="#">{l}</a></li>
+                ))}
+              </ul>
+            </details>
+          ) : (
+            <div key={g.heading} className="ch-footer__group ch-footer__group--leaf">
+              <span className="ch-footer__group-heading ch-footer__group-heading--leaf">{g.heading}</span>
+            </div>
+          )
+        ))}
+      </div>
+    </details>
+  )
+}
+
 export function Footer() {
   return (
     <footer className="ch-footer">
       <div className="ch-footer__grid">
-        {columns.map((col) => (
-          <div key={col.title} className="ch-footer__col">
-            <h3 className="ch-footer__col-title">{col.title}</h3>
-            {col.groups.map((g) => (
-              <div key={g.heading}>
-                <ul className="ch-footer__list">
-                  <li><strong>{g.heading}</strong></li>
-                  {g.links.map((l) => (
-                    <li key={l}><a href="#">{l}</a></li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+        {columns.map((col, i) => (
+          <FooterColumn key={col.title} col={col} colIndex={i} />
         ))}
 
         <div className="ch-footer__app">
           <h3 className="ch-footer__app-title">Baixe o aplicativo Gestão da Internação</h3>
           <div className="ch-footer__qr" aria-hidden="true">QR Code</div>
+          <a className="ch-footer__store-btn" href="#">📱 Baixar na App Store</a>
+          <a className="ch-footer__store-btn" href="#">▶ Baixar no Google Play</a>
+        </div>
+
+        <div className="ch-footer__social">
+          <h3 className="ch-footer__app-title">Siga nossas redes sociais</h3>
+          <div className="ch-footer__social-row">
+            {socials.map((s) => (
+              <a key={s.label} className="ch-footer__social-icon" href="#" aria-label={s.label}>{s.icon}</a>
+            ))}
+          </div>
         </div>
       </div>
       <div className="ch-footer__bottom">
-        Unimed Porto Alegre — Cooperado Online
+        © 2026 Unimed Porto Alegre – Todos os direitos reservados
       </div>
     </footer>
   )

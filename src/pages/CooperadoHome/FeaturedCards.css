@@ -28,3 +28,14 @@
   font-size: 12px;
   cursor: pointer;
 }
+
+@media (max-width: 900px) {
+  .ch-featured {
+    padding: var(--space-16);
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  .ch-fcard { flex: 0 0 240px; scroll-snap-align: start; }
+}

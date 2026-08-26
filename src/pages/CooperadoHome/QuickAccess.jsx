@@ -28,7 +28,10 @@ const items = [
 export function QuickAccess() {
   return (
     <section className="ch-quick">
-      <h2 className="ch-quick__title">Acesso Rápido</h2>
+      <div className="ch-quick__head">
+        <h2 className="ch-quick__title">Acesso Rápido</h2>
+        <button type="button" className="ch-quick__seeall">Ver todos</button>
+      </div>
       <div className="ch-quick__grid">
         {items.map((it) => (
           <div key={it.title} className={`ch-qcard ch-qcard--${it.tone}`}>

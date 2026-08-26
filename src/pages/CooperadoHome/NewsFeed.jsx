@@ -24,6 +24,7 @@ export function NewsFeed() {
   return (
     <section className="ch-news">
       <h2 className="ch-news__title">Fique por dentro</h2>
+      <p className="ch-news__intro">Fique por dentro de todas as novidades, campanhas e comunicados da Unimed Porto Alegre.</p>
 
       <div className="ch-news__search">
         <SearchInput label="Buscar" placeholder="Buscar informativo..." />

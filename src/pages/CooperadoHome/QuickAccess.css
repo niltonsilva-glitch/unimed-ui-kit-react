@@ -29,3 +29,31 @@
 
 .ch-qcard--add { align-items: center; justify-content: center; text-align: center; border-color: var(--border-base-default); }
 .ch-qcard--add .ch-qcard__icon { font-size: 40px; color: var(--neutral-500); }
+
+.ch-quick__head { display: flex; align-items: center; justify-content: space-between; }
+.ch-quick__seeall { display: none; }
+
+@media (max-width: 900px) {
+  .ch-quick { padding: var(--space-24) var(--space-16); }
+  .ch-quick__seeall {
+    display: inline-flex;
+    border: var(--border-size-default) solid var(--green-dark-900);
+    border-radius: var(--radius4);
+    background: transparent;
+    color: var(--green-dark-900);
+    font-family: var(--font-family-body);
+    font-weight: var(--font-weight-semiBold);
+    font-size: 14px;
+    padding: var(--space-8) var(--space-16);
+    cursor: pointer;
+  }
+  .ch-quick__grid {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: var(--space-8);
+    -webkit-overflow-scrolling: touch;
+  }
+  .ch-qcard { flex: 0 0 270px; scroll-snap-align: start; }
+  .ch-qcard--add { display: none; }
+}
