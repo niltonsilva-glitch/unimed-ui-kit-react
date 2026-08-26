@@ -1,8 +1,8 @@
 import { Button } from '../../components'
 import './Header.css'
 
-function NavIcon({ children }) {
-  return <span className="ch-navbtn__icon" aria-hidden="true">{children}</span>
+function NavIcon({ icon, style = 'solid' }) {
+  return <i className={`ch-navbtn__icon fa-${style} fa-${icon}`} aria-hidden="true" />
 }
 
 function NavButton({ active, children, ...props }) {
@@ -30,23 +30,23 @@ export function Header() {
         <div className="ch-header__main">
           <div className="ch-header__row">
             <div className="ch-header__utility">
-              <NavButton><NavIcon>📞</NavIcon> 0800 510 4747</NavButton>
-              <NavButton>👤 Analista de relacionamento ⌄</NavButton>
-              <NavButton>Canis de contato ⌄</NavButton>
+              <NavButton><NavIcon icon="phone" /> 0800 510 4747</NavButton>
+              <NavButton><NavIcon icon="user-circle" style="regular" /> Analista de relacionamento <NavIcon icon="chevron-down" /></NavButton>
+              <NavButton>Canis de contato <NavIcon icon="chevron-down" /></NavButton>
             </div>
-            <div className="ch-search">🔍 Faça sua busca</div>
+            <div className="ch-search"><i className="fa-solid fa-magnifying-glass" aria-hidden="true" /> Faça sua busca</div>
           </div>
 
           <div className="ch-header__rule" />
 
           <div className="ch-header__navrow">
             <nav className="ch-header__nav">
-              <NavButton active>🏠 Início</NavButton>
-              <NavButton>🩺 Minha área profissional</NavButton>
-              <NavButton>👥 Minha cooperativa</NavButton>
-              <NavButton>🎁 Meu benefícios</NavButton>
+              <NavButton active><NavIcon icon="house" style="regular" /> Início</NavButton>
+              <NavButton><NavIcon icon="user-md" /> Minha área profissional</NavButton>
+              <NavButton><NavIcon icon="users" /> Minha cooperativa</NavButton>
+              <NavButton><NavIcon icon="gift" /> Meu benefícios</NavButton>
             </nav>
-            <Button variant="outline" size="sm">Dra. teste ⌄</Button>
+            <Button variant="outline" size="sm"><i className="fa-solid fa-user-md" aria-hidden="true" /> Dra. teste <i className="fa-solid fa-chevron-down" aria-hidden="true" /></Button>
           </div>
         </div>
       </header>
@@ -62,8 +62,8 @@ export function Header() {
           </div>
         </div>
         <div className="ch-header__mobile-actions">
-          <button type="button" className="ch-header__icon-btn" aria-label="Buscar">🔍</button>
-          <button type="button" className="ch-header__chip">👤 Dra. teste ⌄</button>
+          <button type="button" className="ch-header__icon-btn" aria-label="Buscar"><i className="fa-solid fa-magnifying-glass" aria-hidden="true" /></button>
+          <button type="button" className="ch-header__chip"><i className="fa-solid fa-user-md" aria-hidden="true" /> Dra. teste <i className="fa-solid fa-chevron-down" aria-hidden="true" /></button>
         </div>
       </header>
     </>

@@ -37,7 +37,7 @@ export function NewsFeed() {
             <Tag
               key={cat}
               variant={cat === 'Todas' ? 'filled' : 'outline'}
-              tone={cat === 'Todas' ? 'accent3' : 'accent3'}
+              tone="accent3"
               selected={activeCategory === cat}
               onClick={() => setActiveCategory(cat)}
             >
@@ -51,10 +51,10 @@ export function NewsFeed() {
         {visible.map((item) => (
           <article key={item.id} className="ch-newscard">
             <Tag variant="outline" tone="brand">{item.category}</Tag>
-            <span className="ch-newscard__date">📅 {item.date}</span>
+            <span className="ch-newscard__date"><i className="fa-solid fa-calendar" aria-hidden="true" /> {item.date}</span>
             <h3 className="ch-newscard__title">{item.title}</h3>
             <p className="ch-newscard__desc">{item.desc}</p>
-            <span className="ch-newscard__more">Ler mais →</span>
+            <span className="ch-newscard__more">Ler mais <i className="fa-solid fa-arrow-right" aria-hidden="true" /></span>
           </article>
         ))}
       </div>

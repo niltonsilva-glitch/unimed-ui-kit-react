@@ -4,24 +4,27 @@ import './QuickAccess.css'
 const items = [
   {
     tone: 'orange',
-    icon: '📄',
+    icon: 'file-medical',
     title: 'Solicitação online',
     desc: 'Solicite exames online, sem guia SP/SADT. Autorizações imediatas para procedimentos sem auditoria.',
     tag: 'Portal externo',
+    tagTone: 'accent1',
   },
   {
     tone: 'dark',
-    icon: '✅',
+    icon: 'file-circle-check',
     title: 'Portal de Honorários',
     desc: 'Acompanhe seus honorários com clareza. Consulte produção, pagamentos e histórico.',
     tag: 'Portal externo',
+    tagTone: 'action-inverse',
   },
   {
     tone: 'outline',
-    icon: '💠',
+    icon: 'gem',
     title: 'Nome do portal/funcionalidade',
     desc: 'Descrição do portal/funcionalidade',
     tag: 'tag da funcionalidade',
+    tagTone: 'accent3',
   },
 ]
 
@@ -36,8 +39,10 @@ export function QuickAccess() {
         {items.map((it) => (
           <div key={it.title} className={`ch-qcard ch-qcard--${it.tone}`}>
             <div className="ch-qcard__top">
-              <span className="ch-qcard__icon" aria-hidden="true">{it.icon}</span>
-              <Tag variant="outline" tone={it.tone === 'dark' ? 'brand' : 'accent3'}>{it.tag}</Tag>
+              <i className={`ch-qcard__icon fa-solid fa-${it.icon}`} aria-hidden="true" />
+              <Tag variant="outline" tone={it.tagTone}>
+                {it.tag} <i className="fa-solid fa-circle-xmark" aria-hidden="true" />
+              </Tag>
             </div>
             <div>
               <h3 className="ch-qcard__title">{it.title}</h3>
@@ -46,7 +51,7 @@ export function QuickAccess() {
           </div>
         ))}
         <div className="ch-qcard ch-qcard--add">
-          <span className="ch-qcard__icon" aria-hidden="true">⊕</span>
+          <i className="ch-qcard__icon fa-solid fa-circle-plus" aria-hidden="true" />
           <p className="ch-qcard__desc">Adicionar ou Alterar Acesso Rápido</p>
         </div>
       </div>

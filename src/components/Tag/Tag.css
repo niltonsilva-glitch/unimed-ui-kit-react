@@ -15,10 +15,16 @@
   cursor: default;
 }
 .u-tag--clickable { cursor: pointer; }
-.u-tag--outline.u-tag--accent3 { border-color: var(--border-action-default); color: var(--text-action-default); }
+.u-tag i { font-size: 12px; }
+
+.u-tag--outline.u-tag--accent1 { border-color: var(--border-accent1-default); color: var(--text-accent1-default); }
+.u-tag--outline.u-tag--accent3 { border-color: var(--border-accent3-default); color: var(--text-accent3-default); }
 .u-tag--outline.u-tag--neutral { border-color: var(--neutral-700); color: var(--neutral-700); }
-.u-tag--filled.u-tag--accent3 { background: var(--background-dark-default); color: var(--text-inverse); }
-.u-tag--filled.u-tag--brand { background: var(--background-action-default); color: var(--text-inverse); }
-.u-tag--selected { background: var(--background-dark-default); color: var(--text-inverse); border-color: var(--background-dark-default); }
-.u-tag__close { display: inline-flex; }
 .u-tag--outline.u-tag--brand { border-color: var(--border-action-default); color: var(--text-action-default); }
+.u-tag--outline.u-tag--action-inverse { border-color: var(--border-action-inverse-default); color: var(--text-action-inverse-default); }
+
+.u-tag--filled.u-tag--accent3 { background: var(--background-accent3-default); color: var(--text-inverse); }
+.u-tag--filled.u-tag--brand { background: var(--background-action-default); color: var(--text-inverse); }
+
+.u-tag--selected { background: var(--background-accent3-default); color: var(--text-inverse); border-color: var(--background-accent3-default); }
+.u-tag__close { display: inline-flex; }

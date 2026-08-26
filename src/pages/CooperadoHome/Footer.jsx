@@ -53,11 +53,11 @@ const columns = [
 ]
 
 const socials = [
-  { label: 'Facebook', icon: 'f' },
-  { label: 'Twitter/X', icon: '𝕏' },
-  { label: 'LinkedIn', icon: 'in' },
-  { label: 'YouTube', icon: '▶' },
-  { label: 'Instagram', icon: '📷' },
+  { label: 'Facebook', icon: 'facebook-f', style: 'brands' },
+  { label: 'Twitter/X', icon: 'x-twitter', style: 'brands' },
+  { label: 'LinkedIn', icon: 'linkedin-in', style: 'brands' },
+  { label: 'YouTube', icon: 'youtube', style: 'brands' },
+  { label: 'Instagram', icon: 'instagram', style: 'brands' },
 ]
 
 function FooterColumn({ col, colIndex }) {
@@ -98,16 +98,18 @@ export function Footer() {
 
         <div className="ch-footer__app">
           <h3 className="ch-footer__app-title">Baixe o aplicativo Gestão da Internação</h3>
-          <div className="ch-footer__qr" aria-hidden="true">QR Code</div>
-          <a className="ch-footer__store-btn" href="#">📱 Baixar na App Store</a>
-          <a className="ch-footer__store-btn" href="#">▶ Baixar no Google Play</a>
+          <div className="ch-footer__qr" aria-hidden="true"><i className="fa-solid fa-qrcode" aria-hidden="true" /></div>
+          <a className="ch-footer__store-btn" href="#"><i className="fa-brands fa-apple" aria-hidden="true" /> Baixar na App Store</a>
+          <a className="ch-footer__store-btn" href="#"><i className="fa-brands fa-google-play" aria-hidden="true" /> Baixar no Google Play</a>
         </div>
 
         <div className="ch-footer__social">
           <h3 className="ch-footer__app-title">Siga nossas redes sociais</h3>
           <div className="ch-footer__social-row">
             {socials.map((s) => (
-              <a key={s.label} className="ch-footer__social-icon" href="#" aria-label={s.label}>{s.icon}</a>
+              <a key={s.label} className="ch-footer__social-icon" href="#" aria-label={s.label}>
+                <i className={`fa-${s.style} fa-${s.icon}`} aria-hidden="true" />
+              </a>
             ))}
           </div>
         </div>

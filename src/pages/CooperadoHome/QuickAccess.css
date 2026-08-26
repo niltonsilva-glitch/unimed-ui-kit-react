@@ -18,17 +18,22 @@
 .ch-qcard__title { font-family: var(--font-family-display); font-weight: var(--font-weight-semiBold); font-size: 18px; line-height: 28px; margin: 0 0 var(--space-8); }
 .ch-qcard__desc { font-family: var(--font-family-body); font-size: 16px; line-height: 24px; margin: 0; }
 
-.ch-qcard--orange { background: var(--orange-100); border-color: var(--orange-500); }
-.ch-qcard--orange .ch-qcard__icon { color: var(--orange-700); }
+.ch-qcard--orange { background: var(--background-accent1-inverse-default); border-color: var(--border-accent1-default); }
+.ch-qcard--orange .ch-qcard__icon { color: var(--text-accent1-default); }
 .ch-qcard--orange .ch-qcard__title, .ch-qcard--orange .ch-qcard__desc { color: var(--text-body-default); }
 
-.ch-qcard--dark { background: var(--green-dark-900); border-color: var(--border-action-default); color: var(--white); }
+.ch-qcard--dark { background: var(--background-accent3-default); border-color: var(--border-action-default); color: var(--white); }
+.ch-qcard--dark .ch-qcard__icon { color: var(--white); }
 .ch-qcard--dark .ch-qcard__title, .ch-qcard--dark .ch-qcard__desc { color: var(--white); }
 
-.ch-qcard--outline { background: var(--white); border-color: var(--green-dark-700); }
+.ch-qcard--outline { background: var(--white); border-color: var(--border-accent3-default); }
+.ch-qcard--outline .ch-qcard__icon { color: var(--text-accent3-default); }
+.ch-qcard--outline .ch-qcard__title { color: var(--text-body-default); }
+.ch-qcard--outline .ch-qcard__desc { color: var(--text-body-subtle); }
 
-.ch-qcard--add { align-items: center; justify-content: center; text-align: center; border-color: var(--border-base-default); }
-.ch-qcard--add .ch-qcard__icon { font-size: 40px; color: var(--neutral-500); }
+.ch-qcard--add { align-items: center; justify-content: center; text-align: center; border-color: var(--border-base-default); gap: var(--space-8); }
+.ch-qcard--add .ch-qcard__icon { font-size: 48px; width: 60px; color: var(--neutral-500); }
+.ch-qcard--add .ch-qcard__desc { color: var(--old-neutral-800); font-family: var(--font-family-display); font-size: 18px; line-height: 28px; text-align: center; }
 
 .ch-quick__head { display: flex; align-items: center; justify-content: space-between; }
 .ch-quick__seeall { display: none; }

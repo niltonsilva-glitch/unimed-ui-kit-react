@@ -1,11 +1,11 @@
 import './BottomNav.css'
 
 const items = [
-  { icon: '🏠', label: 'Início', active: true },
-  { icon: '🩺', label: 'Minha área profissional' },
-  { icon: '👥', label: 'Minha cooperativa' },
-  { icon: '🎁', label: 'Meus benefícios' },
-  { icon: '🎧', label: 'Canais de atendimento' },
+  { icon: 'house', style: 'regular', label: 'Início', active: true },
+  { icon: 'user-md', style: 'solid', label: 'Minha área profissional' },
+  { icon: 'users', style: 'solid', label: 'Minha cooperativa' },
+  { icon: 'gift', style: 'solid', label: 'Meus benefícios' },
+  { icon: 'headset', style: 'solid', label: 'Canais de atendimento' },
 ]
 
 export function BottomNav() {
@@ -18,7 +18,7 @@ export function BottomNav() {
             type="button"
             className={`ch-bottomnav__item${it.active ? ' ch-bottomnav__item--active' : ''}`}
           >
-            <span className="ch-bottomnav__icon" aria-hidden="true">{it.icon}</span>
+            <i className={`ch-bottomnav__icon fa-${it.style} fa-${it.icon}`} aria-hidden="true" />
             <span>{it.label}</span>
           </button>
         ))}

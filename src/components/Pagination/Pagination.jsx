@@ -12,7 +12,7 @@ export function Pagination({ from = 1, to = 16, total = 200, unit = 'informativo
           disabled={page <= 1}
           onClick={() => go(page - 1)}
           aria-label="Página anterior"
-        >‹</button>
+        ><i className="fa-solid fa-chevron-left" aria-hidden="true" /></button>
         {[1, 2, 3, 4].map((p) => (
           <button
             key={p}
@@ -32,7 +32,7 @@ export function Pagination({ from = 1, to = 16, total = 200, unit = 'informativo
           className="u-pagination__item"
           onClick={() => go(page + 1)}
           aria-label="Próxima página"
-        >›</button>
+        ><i className="fa-solid fa-chevron-right" aria-hidden="true" /></button>
       </div>
     </div>
   )

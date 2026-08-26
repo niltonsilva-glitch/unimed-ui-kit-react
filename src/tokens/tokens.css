@@ -134,6 +134,27 @@
   --shadow-lg: 0px 6px 8px 0px rgba(0,0,0,.10);
   --shadow-xl: 0px 8px 10px 0px rgba(0,0,0,.10);
 
+  /* ---- Semânticos: accent 1 / accent 3 / inverse (fundations extra, usados na Home Cooperado) ---- */
+  --text-accent1-default: var(--orange-700);
+  --border-accent1-default: var(--orange-500);
+  --background-accent1-inverse-default: var(--orange-100);
+
+  --text-accent3-default: var(--green-dark-700);
+  --border-accent3-default: var(--green-dark-700);
+  --background-accent3-default: var(--green-dark-900);
+
+  --text-action-inverse-default: #cceedf;
+  --border-action-inverse-default: #cceedf;
+
+  --background-success-inverse-pressed: var(--green-lime-300);
+
+  /* ---- Legado: valores brutos citados no Figma "Novo Site Cooperado" sem token nomeado ---- */
+  --gravy-fa6-navy: #183153;
+  --old-neutral-600: #4f575e;
+  --old-neutral-800: #101213;
+  --news-card-title-ink: #1f262e;
+  --old-neutral-700: #272b30;
+
   /* ---- Tipografia ---- */
   --font-family-display: 'Unimed Slab 2020', Georgia, 'Times New Roman', serif;
   --font-family-body: 'Unimed Sans 2020', -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
